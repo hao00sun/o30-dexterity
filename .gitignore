@@ -1,11 +1,30 @@
+# Python
 __pycache__/
-/.venv/
-/.env
-/.env.*
-/assets/
-/outputs/
-/runs/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Training outputs
+runs/
+logs/
+checkpoints/
+*.zip
+*.onnx
 *.pt
 *.pth
-*.onnx
-*.zip
+*.tensorboard
+
+# Local vendor assets are fetched from the official source on demand.
+assets/vendor/
+
+# Local hardware/camera calibration secrets and machine-specific files
+configs/local/
+*.serial
+*.bag
+*.mcap
+.DS_Store
+Thumbs.db

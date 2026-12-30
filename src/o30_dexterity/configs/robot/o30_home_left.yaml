@@ -1,0 +1,5 @@
+# Palm-up open reset used by the simulation.
+status: SIMULATION_OPEN
+hand: left
+unit: rad
+joint_positions_rad: {}

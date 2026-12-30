@@ -1,0 +1,28 @@
+# Nominal fixed-wrist scene and actuator parameters for simulation.
+physics:
+  timestep_s: 0.002
+  substeps: 10
+  integrator: implicitfast
+  cone: elliptic
+
+actuator:
+  position_kp: 8.0
+  position_kv: 0.25
+  effort_limit_nm: 0.65
+  target_slew_rate_rad_s: 2.5
+
+hand:
+  mount_position_m: [0.0, 0.0, 0.08]
+  # MuJoCo xyaxes: first vector is local X, second vector is local Y.
+  mount_xyaxes: [0.0, 0.0, 1.0, 0.0, -1.0, 0.0]
+  geom_friction: [1.2, 0.006, 0.0001]
+
+object_defaults:
+  geom_friction: [0.9, 0.005, 0.0001]
+  contact_dim: 3
+
+wrist_visual:
+  # Approximate docking-link placement in the O30 base axes, in metres.
+  position_in_o30_mount_m: [0.0, 0.0, -0.012]
+  quaternion_in_o30_mount_wxyz: [1.0, 0.0, 0.0, 0.0]
+

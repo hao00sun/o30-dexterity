@@ -1,0 +1,21 @@
+name: pen
+object:
+  type: capsule
+  total_length_m: 0.098
+  shaft_half_length_m: 0.043
+  shaft_radius_m: 0.006
+  shaft_mass_kg: 0.012
+  visual_mark_m: [0.0, 0.0, 0.046]
+  friction: [0.9, 0.005, 0.0001]
+fixture:
+  object_spawn_x_m: 0.092
+  max_xy_drift_m: 0.085
+  # The pen's local +Z axis is initially aligned with world +X.
+  support_extent_xy_m: [0.03225, 0.0033]
+  support_half_height_m: 0.006
+  initial_quat_wxyz: [0.7071067811865476, 0.0, 0.7071067811865475, 0.0]
+task:
+  target_count: 4
+  target_step_rad: 1.5707963267948966
+  consecutive_success_steps: 5
+  orientation_tolerance_rad: 0.25

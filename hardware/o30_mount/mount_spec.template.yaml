@@ -1,0 +1,14 @@
+# Empty measurement template for physical hardware.
+model: Linker Hand O30
+hardware_revision: null
+hand_side: null
+source_drawing_revision: null
+bolt_pattern:
+  hole_count: null
+  hole_diameter_mm: null
+  pitch_x_mm: null
+  pitch_y_mm: null
+  thread: null
+fixture_in_o30_base:
+  position_m: null
+  quaternion_wxyz: null

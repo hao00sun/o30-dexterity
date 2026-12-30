@@ -1,0 +1,49 @@
+# Three-point grip with ring/little fingertip bracing along the adjacent cube side.
+# Fit in MuJoCo using the O30i 0803 meshes and a synthetic cube.
+cube_half_extent_m: 0.017
+settle_substeps: 125
+cube_position_right_m: [0.101988431185, -0.000874869905, 0.164284824376]
+cube_quaternion_right_wxyz: [0.939303011042, 0.303176046192, -0.063613676074, -0.147470128087]
+joint_positions_rad:
+  thumb_cmc_roll: 0.014325861335
+  thumb_cmc_yaw: 1.925640362047
+  thumb_mcp: 1.090735535281
+  thumb_ip: 0.001811116016
+  index_mcp_roll: 0.037109000000
+  index_mcp_pitch: 0.529347475581
+  index_pip: 1.218673401959
+  index_dip: 0.055007962763
+  middle_mcp_roll: -0.008682473636
+  middle_mcp_pitch: 0.460287928043
+  middle_pip: 1.332879556412
+  middle_dip: 0.014141404355
+  ring_mcp_roll: -0.129362054084
+  ring_mcp_pitch: 0.548087525959
+  ring_pip: 1.007424829610
+  ring_dip: 0.263587454775
+  pinky_mcp_roll: -0.183499000000
+  pinky_mcp_pitch: 0.319058531111
+  pinky_pip: 1.282691608691
+  pinky_dip: 0.358461074338
+# Position targets add a simulated closing preload.
+joint_targets_rad:
+  thumb_cmc_roll: 0.001796826347
+  thumb_cmc_yaw: 1.865601709667
+  thumb_mcp: 1.150199736311
+  thumb_ip: 0.017437396106
+  index_mcp_roll: 0.037110000000
+  index_mcp_pitch: 0.544544381045
+  index_pip: 1.230587361566
+  index_dip: 0.057781029266
+  middle_mcp_roll: -0.023727522471
+  middle_mcp_pitch: 0.478191237545
+  middle_pip: 1.345408589770
+  middle_dip: 0.017302759534
+  ring_mcp_roll: -0.111310180279
+  ring_mcp_pitch: 0.532478194834
+  ring_pip: 1.031527960919
+  ring_dip: 0.270562724147
+  pinky_mcp_roll: -0.183500000000
+  pinky_mcp_pitch: 0.327871896373
+  pinky_pip: 1.275722636535
+  pinky_dip: 0.362567855900

@@ -1,0 +1,39 @@
+{
+  "model": "Linker Hand O30 / O30i 0803 URDF",
+  "urdf_revision": "49f26021b0a91ff5c33150df22970c07bb548672",
+  "sdk_source": "linkerbot-hand-ros2-sdk O30 feature guide",
+  "sdk_joint_order": [
+    "thumb_rotation", "thumb_roll", "index_abd", "middle_abd", "ring_abd", "pinky_abd",
+    "thumb_root1", "index_root1", "middle_root1", "ring_root1", "pinky_root1",
+    "index_root2", "middle_root2", "ring_root2", "pinky_root2",
+    "thumb_tip", "index_tip", "middle_tip", "ring_tip", "pinky_tip"
+  ],
+  "urdf_to_sdk": [
+    {"urdf": "thumb_cmc_roll", "sdk": "thumb_roll", "sign": null, "offset_rad": null},
+    {"urdf": "thumb_cmc_yaw", "sdk": "thumb_rotation", "sign": null, "offset_rad": null},
+    {"urdf": "thumb_mcp", "sdk": "thumb_root1", "sign": null, "offset_rad": null},
+    {"urdf": "thumb_ip", "sdk": "thumb_tip", "sign": null, "offset_rad": null},
+    {"urdf": "index_mcp_roll", "sdk": "index_abd", "sign": null, "offset_rad": null},
+    {"urdf": "index_mcp_pitch", "sdk": "index_root1", "sign": null, "offset_rad": null},
+    {"urdf": "index_pip", "sdk": "index_root2", "sign": null, "offset_rad": null},
+    {"urdf": "index_dip", "sdk": "index_tip", "sign": null, "offset_rad": null},
+    {"urdf": "middle_mcp_roll", "sdk": "middle_abd", "sign": null, "offset_rad": null},
+    {"urdf": "middle_mcp_pitch", "sdk": "middle_root1", "sign": null, "offset_rad": null},
+    {"urdf": "middle_pip", "sdk": "middle_root2", "sign": null, "offset_rad": null},
+    {"urdf": "middle_dip", "sdk": "middle_tip", "sign": null, "offset_rad": null},
+    {"urdf": "ring_mcp_roll", "sdk": "ring_abd", "sign": null, "offset_rad": null},
+    {"urdf": "ring_mcp_pitch", "sdk": "ring_root1", "sign": null, "offset_rad": null},
+    {"urdf": "ring_pip", "sdk": "ring_root2", "sign": null, "offset_rad": null},
+    {"urdf": "ring_dip", "sdk": "ring_tip", "sign": null, "offset_rad": null},
+    {"urdf": "pinky_mcp_roll", "sdk": "pinky_abd", "sign": null, "offset_rad": null},
+    {"urdf": "pinky_mcp_pitch", "sdk": "pinky_root1", "sign": null, "offset_rad": null},
+    {"urdf": "pinky_pip", "sdk": "pinky_root2", "sign": null, "offset_rad": null},
+    {"urdf": "pinky_dip", "sdk": "pinky_tip", "sign": null, "offset_rad": null}
+  ],
+  "calibration_status": "NAME_MAPPING_ONLY; joint direction, raw conversion, zero offsets and actual ranges must be checked against the connected device capabilities and measured motion before hardware control",
+  "notes": [
+    "Never assume URDF XML order equals the ROS 2 SDK command order.",
+    "The current SDK capability profile and HandCommandClient.joint_names are the runtime source of truth.",
+    "sign and offset_rad are intentionally null; do not guess them from semantic names."
+  ]
+}
